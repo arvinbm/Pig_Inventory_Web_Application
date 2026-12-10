@@ -1,0 +1,12 @@
+# Dependencies (installed with npm install)
+node_modules/
+
+# IDE settings
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+npm-debug.log*

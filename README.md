@@ -47,9 +47,14 @@ Each subclass extends the base `Pigs` class with breed-specific attributes and v
 ```
 Pig_Inventory_Web_Application/
   src/
-    models/         # Pigs base class and subclasses
-    controller/     # PigsController — state management and localStorage
-    ui/             # DOM rendering and event handling
+    scripts/        # TypeScript source
+      Pigs.ts             # Pigs base class and the four breed subclasses
+      PigsController.ts   # state management and localStorage persistence
+      main.ts             # DOM rendering and event handling
+    build/          # compiled JavaScript loaded by index.html
+    css/styles.css
+    index.html
+  screenshots/
   tsconfig.json
   package.json
 ```
@@ -74,10 +79,10 @@ npm install
 ### Build
 
 ```bash
-npx tsc
+npx -p typescript tsc
 ```
 
-This compiles all TypeScript source files into ES6 JavaScript modules in-place.
+This compiles the TypeScript in `src/scripts/` into ES6 JavaScript modules in `src/build/`. The compiled files are committed, so you only need this step after changing the TypeScript.
 
 ### Run
 
